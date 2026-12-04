@@ -1,3 +1,5 @@
+
+
 # My Deep Learning Library for Common Lisp using libTH/libTHNN
 
 ## NEWS (2021-01-04)
@@ -47,7 +49,7 @@
   if libTH uses Accelerator.framework.
 
 ## How to Load
-  1. Build https://bitbucket.org/chunsj/libth/src/master/ and install two libraries.
+  1. Build https://bitbucket.org/chunsj/libth/src/master/ and install two libraries into /usr/local/lib or another directory which ld can find.
   2. You'll need my utility library mu.
   3. Link or clone this repository and mu into quicklisp's local-projects
   4. Check location of library path in the load.lisp file.
